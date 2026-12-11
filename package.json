@@ -1,0 +1,37 @@
+{
+  "name": "@shelamkoff/rector-renderer-paragraph",
+  "version": "2.0.1",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "src",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_LICENSES.txt"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shelamkoff/rector-renderer-paragraph.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "description": "Rector paragraph read-only renderer",
+  "exports": {
+    ".": {
+      "types": "./src/renderer/renderers/paragraph/index.d.ts",
+      "import": "./src/renderer/renderers/paragraph/index.js"
+    },
+    "./styles.css": "./src/styles/renderers/paragraph.css"
+  },
+  "dependencies": {
+    "@shelamkoff/rector-model": "2.0.1"
+  }
+}
